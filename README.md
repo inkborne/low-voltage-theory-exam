@@ -6,8 +6,17 @@
 <a href="https://github.com/inkborne/low-voltage-theory-exam/actions/workflows/ci.yml"><img alt="Windows CI" src="https://github.com/inkborne/low-voltage-theory-exam/actions/workflows/ci.yml/badge.svg?branch=main"></a>
 <a href="LICENSE"><img alt="Code license: MIT" src="https://img.shields.io/badge/code_license-MIT-2ea44f?style=flat-square"></a>
 <a href="QUESTION_BANK_LICENSE.md"><img alt="Question data: restricted" src="https://img.shields.io/badge/data_license-restricted-d73a49?style=flat-square"></a>
+<br>
 <img alt="Windows 10/11 x64" src="https://img.shields.io/badge/Windows-10%2F11_x64-0078D4?style=flat-square&logo=windows11&logoColor=white">
+<img alt="C# .NET Framework WinForms" src="https://img.shields.io/badge/C%23-.NET_Framework_4.x-512BD4?style=flat-square&logo=dotnet&logoColor=white">
+<img alt="Python 3.12 and OpenCV 5" src="https://img.shields.io/badge/runtime-Python_3.12_%2B_OpenCV_5-3776AB?style=flat-square&logo=python&logoColor=white">
+<img alt="Question bank: 1218 questions" src="https://img.shields.io/badge/question_bank-1%2C218_questions-2563EB?style=flat-square">
+<img alt="Error-prone question bank: 500 questions" src="https://img.shields.io/badge/error--prone-500_questions-7C3AED?style=flat-square">
+<br>
 <img alt="Offline first" src="https://img.shields.io/badge/offline-first-4B5563?style=flat-square">
+<img alt="Privacy first" src="https://img.shields.io/badge/privacy-first-0F766E?style=flat-square&logo=shieldsdotio&logoColor=white">
+<img alt="Community health: 100%" src="https://img.shields.io/badge/community_health-100%25-16A34A?style=flat-square">
+<img alt="Last commit" src="https://img.shields.io/github/last-commit/inkborne/low-voltage-theory-exam?style=flat-square&color=475569">
 
 </div>
 
