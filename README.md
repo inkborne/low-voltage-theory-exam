@@ -90,7 +90,7 @@
 
 ## 用户快速开始
 
-从 GitHub Releases 下载 `低压电工理论模拟考试_单文件版.exe`，复制到任意可写目录后
+从 GitHub Releases 下载 `LvdgExam-win-x64-single.exe`，复制到任意可写目录后
 运行（约 106 MB）。首次启用摄像头时，程序会在界面上提示正在解压内置监控运行时，
 目标目录为当前用户私有目录：
 
@@ -216,8 +216,8 @@ powershell -ExecutionPolicy Bypass -File .\scripts\build.ps1
 产物位于：
 
 ```text
-dist\低压电工理论模拟考试_单文件版.exe
-dist\低压电工理论模拟考试_单文件版.exe.sha256
+dist\LvdgExam-win-x64-single.exe
+dist\LvdgExam-win-x64-single.exe.sha256
 build\monitor_runtime.zip
 ```
 

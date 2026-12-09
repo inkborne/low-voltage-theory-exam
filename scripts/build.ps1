@@ -18,7 +18,7 @@ $source = Join-Path $root "src"
 $buildRoot = [IO.Path]::GetFullPath((Join-Path $root "build"))
 $RuntimeDirectory = [IO.Path]::GetFullPath($RuntimeDirectory)
 $OutputDirectory = [IO.Path]::GetFullPath($OutputDirectory)
-$outputName = "低压电工理论模拟考试_单文件版.exe"
+$outputName = "LvdgExam-win-x64-single.exe"
 
 function Assert-FileHash {
     param([string]$Path, [string]$Expected)
