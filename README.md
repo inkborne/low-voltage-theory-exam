@@ -144,6 +144,7 @@ python scripts/select-error-prone.py --check    # 校验产物与规则、原题
 ```text
 .github/workflows/   GitHub Actions 持续集成
 CHANGELOG.md         版本变更记录
+CODE_OF_CONDUCT.md   社区行为准则
 DISCLAIMER.md        完整免责声明、隐私、监控、责任限制和禁止用途
 build/               本地构建缓存和便携运行时（不提交）
 data/error-prone/    500 道易错题的筛选报告（选题分布、特征覆盖、高分样例）
@@ -153,6 +154,7 @@ docs/                用户文档、易错题筛选说明、修复报告与历�
 models/              模型下载说明和本地 ONNX 文件（不提交）
 monitor/             摄像头助手和 JSON 行协议
 SECURITY.md          安全问题报告与本机隐私说明
+SUPPORT.md           支持范围、问题分流和敏感信息要求
 scripts/             模型下载、运行时准备、解析与易错题筛选工具、发布构建脚本
 src/                 C# WinForms 主程序、bank.json、explanations.json、error-prone.json
 tests/               规则、界面、监控协议、解析、易错专项与隐私回归测试
@@ -294,3 +296,10 @@ GitHub Actions 会运行全部无需摄像头的自动测试、题库解析校�
 - 发布前至少运行 `tests\run-tests.ps1`（含解析校验）；摄像头相关改动还需在真实设备上测试。
 - 发布前确认 `QUESTION_BANK_LICENSE.md` 已随仓库保留，并尽可能使用 Authenticode 证书签名。
 - 不要声称这是官方软件、官方题库或官方监考系统。
+
+## 社区与支持
+
+- 参与讨论和贡献前请阅读 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)。
+- 提交问题前请阅读 [SUPPORT.md](SUPPORT.md)，并确认问题不属于私密安全事项。
+- Bug 和功能建议请使用仓库 Issue 模板；安全漏洞请使用 GitHub 私密安全报告通道。
+- Pull Request 模板包含测试、隐私、许可证和免责声明检查项。

@@ -1,0 +1,93 @@
+name: Bug 报告
+description: 报告可以复现的软件故障、兼容性问题或文档不一致
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。提交前请确认你已阅读 `SUPPORT.md` 和 `DISCLAIMER.md`。
+        请删除真实姓名、证件号、人脸照片、监控截图、账户名和未脱敏日志。
+
+  - type: checkboxes
+    id: prerequisites
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索现有 Issue，未发现相同问题。
+          required: true
+        - label: 我使用的是可公开讨论的非敏感信息，并已移除个人数据。
+          required: true
+        - label: 我知道本项目是非官方学习工具，不是真实考试或官方监考系统。
+          required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: 版本或提交
+      description: 填写发布版本、EXE 文件属性中的版本，或 Git 提交哈希。
+      placeholder: 例如 1.0.0.0 / 45b1dd3
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 出现问题的模式
+      options:
+        - 考试模式
+        - 普通刷题
+        - 我的错题
+        - 易错题精练
+        - 考试记录 / 错题本
+        - 摄像头核验或监控
+        - 构建、安装或启动
+        - 文档或数据校验
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: 运行环境
+      description: Windows 版本、架构、显示缩放、摄像头型号、安装路径是否含中文等。
+      placeholder: Windows 11 23H2 x64；缩放 125%；内置摄像头；路径含中文
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请给出最小、稳定的复现步骤。
+      placeholder: |
+        1. 打开程序
+        2. 选择……
+        3. 点击……
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果
+      description: 可附经过脱敏的错误信息。不要粘贴完整日志或人脸图片。
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: 补充信息
+      description: 可选。截图必须先遮挡姓名、证件号、人脸、路径和其他个人信息。
+    validations:
+      required: false

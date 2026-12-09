@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 私密报告安全漏洞
+    url: https://github.com/inkborne/low-voltage-theory-exam/security/advisories/new
+    about: 请勿在公开 Issue 中披露漏洞、密钥或个人数据。
+  - name: 阅读完整免责声明
+    url: https://github.com/inkborne/low-voltage-theory-exam/blob/main/DISCLAIMER.md
+    about: 使用、题库、人脸、隐私、监控、责任限制和禁止用途说明。
+  - name: 使用说明与支持边界
+    url: https://github.com/inkborne/low-voltage-theory-exam/blob/main/SUPPORT.md
+    about: 提交问题前先确认支持范围和脱敏要求。
