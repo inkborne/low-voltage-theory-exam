@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows-tests:
+    runs-on: windows-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate Python sources and monitor protocol
+        run: |
+          python -m py_compile monitor/monitor_helper.py tests/test_monitor_helper.py tests/test_monitor_protocol.py scripts/explanations.py scripts/select-error-prone.py
+          python scripts/explanations.py
+          python tests/test_monitor_protocol.py
+
+      - name: Validate question explanations and error-prone selection
+        run: |
+          python scripts/explanations.py validate
+          python scripts/explanations.py verify
+          python scripts/select-error-prone.py --check
+
+      - name: Run C# tests
+        shell: powershell
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File .\tests\run-tests.ps1

@@ -1,0 +1,51 @@
+# Build outputs and generated packages
+/build/
+/dist/
+*.exe
+*.pdb
+*.zip
+
+# Downloaded model binaries
+/models/*.onnx
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# .NET and IDE state
+.vs/
+.vscode/
+bin/
+obj/
+*.user
+*.suo
+TestResults/
+*.trx
+
+# Local runtime data and camera records
+monitor.log
+*.jpg
+*.jpeg
+snapshots/
+lvdg-monitor-test-*/
+
+# Local scratch files
+*.tmp
+*.part
+*.download
+
+# Internal agent/work notes
+/.workbuddy/
+
+# Local secrets and signing certificates
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
