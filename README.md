@@ -1,5 +1,16 @@
 # 低压电工作业理论模拟考试
 
+<div align="center">
+
+<a href="https://github.com/inkborne/low-voltage-theory-exam/tags"><img alt="Release" src="https://img.shields.io/github/v/tag/inkborne/low-voltage-theory-exam?label=release&style=flat-square&color=f28b18"></a>
+<a href="https://github.com/inkborne/low-voltage-theory-exam/actions/workflows/ci.yml"><img alt="Windows CI" src="https://github.com/inkborne/low-voltage-theory-exam/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+<a href="LICENSE"><img alt="Code license: MIT" src="https://img.shields.io/badge/code_license-MIT-2ea44f?style=flat-square"></a>
+<a href="QUESTION_BANK_LICENSE.md"><img alt="Question data: restricted" src="https://img.shields.io/badge/data_license-restricted-d73a49?style=flat-square"></a>
+<img alt="Windows 10/11 x64" src="https://img.shields.io/badge/Windows-10%2F11_x64-0078D4?style=flat-square&logo=windows11&logoColor=white">
+<img alt="Offline first" src="https://img.shields.io/badge/offline-first-4B5563?style=flat-square">
+
+</div>
+
 一个面向 Windows 10/11 的本地、非官方低压电工理论练习工具。程序提供考试模式、
 刷题模式、错题练习、**易错题精练（500 道专项题库）**、**逐题解析**、自由切题、
 提前交卷和本地摄像头一致性监测，可将监控运行时内置为单个 EXE。
@@ -12,6 +23,21 @@
 > 本项目的历史版本、当前版本、后续版本、分支、发行包和派生版本，并覆盖
 > 非官方性质、题库与解析误差、模拟成绩、人脸与隐私、监控与防作弊限制、数据丢失、
 > 第三方组件、未签名 EXE、兼容性、责任限制和禁止用途。不同意该声明请停止使用。
+
+## 界面预览
+
+> 截图由自动化 UI 测试生成，使用模拟数据；姓名、证件号和准考证号已脱敏。
+
+<p align="center">
+  <a href="docs/images/entry.png"><img src="docs/images/entry.png" width="49%" alt="模式选择与入场核验"></a>
+  <a href="docs/images/exam.png"><img src="docs/images/exam.png" width="49%" alt="正式模拟考试与分页答题卡"></a>
+</p>
+
+<p align="center">
+  <a href="docs/images/practice.png"><img src="docs/images/practice.png" width="100%" alt="刷题即时反馈与逐题解析"></a>
+</p>
+
+<p align="center"><sub>模式选择 · 本地核验 · 90 分钟考试 · 分页答题卡 · 即时判题 · 逐题解析</sub></p>
 
 ## 功能
 
@@ -151,6 +177,7 @@ data/error-prone/    500 道易错题的筛选报告（选题分布、特征覆�
 data/explain/        题库解析的分片任务、撰写规范、产物与人工复核修订
 dist/                单文件 EXE、校验文件（不提交）
 docs/                用户文档、易错题筛选说明、修复报告与历史评审归档
+docs/images/         README 使用的脱敏界面预览图
 models/              模型下载说明和本地 ONNX 文件（不提交）
 monitor/             摄像头助手和 JSON 行协议
 SECURITY.md          安全问题报告与本机隐私说明

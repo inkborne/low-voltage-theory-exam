@@ -187,6 +187,7 @@ namespace LvdgExam
                 Invoke(form, "Choose", wrong);
                 if ((int)currentField.GetValue(form) != 0 || !next.Enabled)
                     throw new Exception("刷题模式答案反馈或下一题解锁失败");
+                CaptureCurrent(form, "practice_answer");
                 int other = (wrong + 1) % paper[0].Options.Length;
                 Invoke(form, "Choose", other);
                 if (answers[0] != wrong)
